@@ -2,7 +2,7 @@
 
 **Turns a raw event log into daily activity, module usage and an ordered funnel, with every excluded row accounted for.**
 
-[Read the case study](https://h-yang-26.github.io/projects/product-usage-analytics-demo/) · [How this was built](#how-this-was-built) · [Portfolio](https://h-yang-26.github.io/)
+[Read the case study](https://h-yang.dev/projects/product-usage-analytics-demo/) · [How this was built](#how-this-was-built) · [Portfolio](https://h-yang.dev/)
 
 **Synthetic demonstration; not actual company analytics.**
 
@@ -138,7 +138,7 @@ Expected fixture values are derived by hand from the trace table in `tests/conft
 
 ## How this was built
 
-All data in this project is fictional, and the results say nothing about my employer’s systems. The project was built independently of my employer: ChatGPT and Claude helped with design and planning, Codex and Claude Code did the technical work under my direction, and I made the judgment calls and approved the results. [How these were built](https://h-yang-26.github.io/how-these-were-built/) on the portfolio site explains who decided what and how the results were checked.
+All data in this project is fictional, and the results say nothing about any employer’s or client’s systems. The project was built independently: ChatGPT and Claude helped with design and planning, Codex and Claude Code did the technical work under my direction, and I made the judgment calls and approved the results. [How these were built](https://h-yang.dev/how-these-were-built/) on the portfolio site explains who decided what and how the results were checked.
 
 ## Attribution and licenses
 
